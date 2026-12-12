@@ -1,21 +1,6 @@
 # PH今日热榜 | 2026-12-12
 
-## [1. Altertable.ai](https://www.producthunt.com/products/altertable?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29)
-**标语**：The agentic platform that puts your company data to work
-**介绍**：Altertable is an AI-native data platform built on DuckDB for agents, apps, and humans. Ingest records and files through SQL, APIs, or existing pipelines. Capture product events with SDKs, and send logs, traces, and metrics through OpenTelemetry. Federate queries across your databases, warehouses, and S3 buckets, leaving the data where it lives. Join ingested and external data with the same SQL engine. Add metrics, semantic models, and docs as shared context for agents and humans.
-**产品网站**: [立即访问](https://www.producthunt.com/r/KW7LJOPS65CTLO?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29)
-**Product Hunt**: [View on Product Hunt](https://www.producthunt.com/products/altertable?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29)
-
-![Altertable.ai](https://ph-files.imgix.net/ddbd6c94-a467-4b4a-a700-521ac7c22841.png?auto=format)
-
-**关键词**：Altertable.ai, The agentic platform that puts your company data to work
-**票数**: 🔺304
-**是否精选**：是
-**发布时间**：2026年12月11日 PM04:01 (北京时间)
-
----
-
-## [2. Claude Duet](https://www.producthunt.com/products/claude?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29)
+## [1. Claude Duet](https://www.producthunt.com/products/claude?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29)
 **标语**：Proactive AI agent for work
 **介绍**：Make room for your best work with Claude Duet. It's a proactive agent that comes to you first. Throughout the day, it checks connected tools like your email and calendar and picks up tasks before you ask. It has its own computer in the cloud, so it can keep working while you're away. Now out of research preview and available as a standalone app in more than 150 countries for Pro, Max, Ultra, and Team plans, with no waitlist. We're working to bring it to the EEA, the UK, and Switzerland next.
 **产品网站**: [立即访问](https://www.producthunt.com/r/VCVVGHYYKJ5L4S?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29)
@@ -23,8 +8,23 @@
 
 ![Claude Duet](https://ph-files.imgix.net/616f69a5-486c-475d-9330-ef7bbf0ed29c.png?auto=format)
 
-**关键词**：Proactive AI agent for work, Claude Duet
-**票数**: 🔺293
+**关键词**：Claude Duet, Proactive AI agent for work
+**票数**: 🔺380
+**是否精选**：是
+**发布时间**：2026年12月11日 PM04:01 (北京时间)
+
+---
+
+## [2. Altertable.ai](https://www.producthunt.com/products/altertable?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29)
+**标语**：The agentic platform that puts your company data to work
+**介绍**：Altertable is an AI-native data platform built on DuckDB for agents, apps, and humans. Ingest records and files through SQL, APIs, or existing pipelines. Capture product events with SDKs, and send logs, traces, and metrics through OpenTelemetry. Federate queries across your databases, warehouses, and S3 buckets, leaving the data where it lives. Join ingested and external data with the same SQL engine. Add metrics, semantic models, and docs as shared context for agents and humans.
+**产品网站**: [立即访问](https://www.producthunt.com/r/KW7LJOPS65CTLO?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29)
+**Product Hunt**: [View on Product Hunt](https://www.producthunt.com/products/altertable?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29)
+
+![Altertable.ai](https://ph-files.imgix.net/ddbd6c94-a467-4b4a-a700-521ac7c22841.png?auto=format)
+
+**关键词**：The agentic platform that puts your company data to work, Altertable.ai
+**票数**: 🔺355
 **是否精选**：是
 **发布时间**：2026年12月11日 PM04:01 (北京时间)
 
@@ -38,8 +38,8 @@
 
 ![Nico](https://ph-files.imgix.net/6bf421b4-7635-45d0-9bcc-2f19735fdd60.jpeg?auto=format)
 
-**关键词**：Nico, AI desktop buddy. Share your screen, talk about anything.
-**票数**: 🔺230
+**关键词**：AI desktop buddy. Share your screen, talk about anything., Nico
+**票数**: 🔺342
 **是否精选**：是
 **发布时间**：2026年12月11日 PM04:01 (北京时间)
 
@@ -53,8 +53,8 @@
 
 ![Claude Explore](https://ph-files.imgix.net/launch-image-uploads/7aaabd96-e3a1-4d19-bac5-04a7f0733e6c/e83611ef18641eec07d415ebaa7f09095e0d60d7d59435a21e7d3b00b954cdcb.png?auto=format)
 
-**关键词**：Claude Explore, remix, and share what people make with Claude, Find
-**票数**: 🔺178
+**关键词**：and share what people make with Claude, remix, Claude Explore, Find
+**票数**: 🔺211
 **是否精选**：是
 **发布时间**：2026年12月11日 PM04:01 (北京时间)
 
@@ -68,14 +68,29 @@
 
 ![Qwen-SVG](https://ph-files.imgix.net/3515c5df-cbd3-438b-91c1-2b2f8226eed0.jpeg?auto=format)
 
-**关键词**：Audio Generation Through Code, SVG, Unified Vision, Qwen, Language
-**票数**: 🔺126
+**关键词**：SVG, Language, Audio Generation Through Code, Unified Vision, Qwen
+**票数**: 🔺139
 **是否精选**：是
 **发布时间**：2026年12月11日 PM04:01 (北京时间)
 
 ---
 
-## [6. Hronika](https://www.producthunt.com/products/hronika?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29)
+## [6. Tacit Headphones](https://www.producthunt.com/products/tacit-headphones?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29)
+**标语**：Headphones that turn silently mouthed words into AI prompts
+**介绍**：Tacit makes over-ear headphones with Silent Speech: you mouth words without sound, and radio sensors in each earcup detect lip, tongue and jaw movement and turn it into text, an AI prompt or a command. They also have ANC, transparency mode, 38 mm drivers and Bluetooth 5.4. The Founder Edition is $499, with a $99 refundable deposit. Shipping is planned for fall 2027, to the continental U.S. only.
+**产品网站**: [立即访问](https://www.producthunt.com/r/R54MEV47CTM7DC?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29)
+**Product Hunt**: [View on Product Hunt](https://www.producthunt.com/products/tacit-headphones?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29)
+
+![Tacit Headphones](https://ph-files.imgix.net/f60030c3-a265-468a-aba8-ac151a2872e8.jpeg?auto=format)
+
+**关键词**：Tacit Headphones, Headphones that turn silently mouthed words into AI prompts
+**票数**: 🔺123
+**是否精选**：是
+**发布时间**：2026年12月11日 PM04:01 (北京时间)
+
+---
+
+## [7. Hronika](https://www.producthunt.com/products/hronika?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29)
 **标语**：Version control for AI agents
 **介绍**：Hronika saves every inference and tool call as a checkpoint. If your agent’s context gets messy or too long, you can step back to an earlier checkpoint.
 **产品网站**: [立即访问](https://www.producthunt.com/r/R7S5QPOTD6Y67T?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29)
@@ -84,43 +99,13 @@
 ![Hronika](https://ph-files.imgix.net/89fae719-563d-498d-be82-c68091b049c3.png?auto=format)
 
 **关键词**：Version control for AI agents, Hronika
-**票数**: 🔺112
+**票数**: 🔺121
 **是否精选**：是
 **发布时间**：2026年12月11日 PM04:01 (北京时间)
 
 ---
 
-## [7. Tacit Headphones](https://www.producthunt.com/products/tacit-headphones?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29)
-**标语**：Headphones that turn silently mouthed words into AI prompts
-**介绍**：Tacit makes over-ear headphones with Silent Speech: you mouth words without sound, and radio sensors in each earcup detect lip, tongue and jaw movement and turn it into text, an AI prompt or a command. They also have ANC, transparency mode, 38 mm drivers and Bluetooth 5.4. The Founder Edition is $499, with a $99 refundable deposit. Shipping is planned for fall 2027, to the continental U.S. only.
-**产品网站**: [立即访问](https://www.producthunt.com/r/R54MEV47CTM7DC?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29)
-**Product Hunt**: [View on Product Hunt](https://www.producthunt.com/products/tacit-headphones?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29)
-
-![Tacit Headphones](https://ph-files.imgix.net/f60030c3-a265-468a-aba8-ac151a2872e8.jpeg?auto=format)
-
-**关键词**：Headphones that turn silently mouthed words into AI prompts, Tacit Headphones
-**票数**: 🔺107
-**是否精选**：是
-**发布时间**：2026年12月11日 PM04:01 (北京时间)
-
----
-
-## [8. Exa 3.1](https://www.producthunt.com/products/exa-ai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29)
-**标语**：Faster search for AI agents, with a bigger structured index
-**介绍**：Exa 3.1 upgrades Exa's search API for AI agents with a new embedding model, lower latency and more token-efficient highlights. Per Exa, Exa Lite median latency drops from 408 to 134 ms and Exa Auto from 1,378 to 843 ms. Its structured index now holds over 13.9 billion entities, including SEC filings and economic indicators. Available today through the API at no extra cost, with no code changes.
-**产品网站**: [立即访问](https://www.producthunt.com/r/DKB7QOFKHQSU7X?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29)
-**Product Hunt**: [View on Product Hunt](https://www.producthunt.com/products/exa-ai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29)
-
-![Exa 3.1](https://ph-files.imgix.net/b5dc58bd-d948-4811-826f-90bf4401a876.png?auto=format)
-
-**关键词**：with a bigger structured index, Exa 3.1, Faster search for AI agents
-**票数**: 🔺100
-**是否精选**：是
-**发布时间**：2026年12月11日 PM04:01 (北京时间)
-
----
-
-## [9. Texthyper](https://www.producthunt.com/products/texthyper?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29)
+## [8. Texthyper](https://www.producthunt.com/products/texthyper?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29)
 **标语**：Open source read-it-later app built around highlights
 **介绍**：A free, open source Instapaper alternative. Save articles from anywhere, read without clutter, and highlight what matters. Every article is archived in full, and Claude or ChatGPT can search what you've read. Apps for iPhone, iPad, Android and every major browser. Free for the first 1,000 accounts.
 **产品网站**: [立即访问](https://www.producthunt.com/r/TRHWCVA6DS4FJJ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29)
@@ -128,14 +113,14 @@
 
 ![Texthyper](https://ph-files.imgix.net/launch-image-uploads/625e8496-6bd9-49fd-a86c-221bddac8499/edc40839205baa5797273b8ac3e8034b26350973ba8b0dbf58b6503df595018d.png?auto=format)
 
-**关键词**：it, Open source read, later app built around highlights, Texthyper
-**票数**: 🔺97
+**关键词**：it, Texthyper, Open source read, later app built around highlights
+**票数**: 🔺107
 **是否精选**：是
 **发布时间**：2026年12月11日 PM04:01 (北京时间)
 
 ---
 
-## [10. Koyal TTS by Plivo](https://www.producthunt.com/products/plivo?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29)
+## [9. Koyal TTS by Plivo](https://www.producthunt.com/products/plivo?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29)
 **标语**：TTS for voice agents native in 14+ languages all <200ms
 **介绍**：Koyal is Plivo's own text-to-speech model for real-time voice agents. Built Indic-first: Hindi, Marathi, Gujarati, Bengali, Tamil, Telugu and Kannada, plus English in US, UK, Indian and Australian accents. It switches between English and another language mid-sentence, and reads names, amounts, phone numbers and order IDs right. First audio in under 200ms, hosted in the US and India. $0.0065/min (₹0.65/min). Spanish, Arabic, Mandarin, French and more coming soon.
 **产品网站**: [立即访问](https://www.producthunt.com/r/ZOFEKYU3EQWEE5?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29)
@@ -144,28 +129,28 @@
 ![Koyal TTS by Plivo](https://ph-files.imgix.net/0b6d26df-5439-4aa8-afd4-4230a5df1902.jpeg?auto=format)
 
 **关键词**：Koyal TTS by Plivo, TTS for voice agents native in 14+ languages all <200ms
-**票数**: 🔺94
+**票数**: 🔺102
 **是否精选**：是
 **发布时间**：2026年12月11日 PM04:01 (北京时间)
 
 ---
 
-## [11. Lumo Code](https://www.producthunt.com/products/proton-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29)
-**标语**：Private AI coding for your terminal
-**介绍**：Lumo Code works on your project in your terminal. Write code, run tests, and review changes with an open-source coding agent built for privacy.
-**产品网站**: [立即访问](https://www.producthunt.com/r/UQGO47CXFELPZM?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29)
-**Product Hunt**: [View on Product Hunt](https://www.producthunt.com/products/proton-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29)
+## [10. Exa 3.1](https://www.producthunt.com/products/exa-ai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29)
+**标语**：Faster search for AI agents, with a bigger structured index
+**介绍**：Exa 3.1 upgrades Exa's search API for AI agents with a new embedding model, lower latency and more token-efficient highlights. Per Exa, Exa Lite median latency drops from 408 to 134 ms and Exa Auto from 1,378 to 843 ms. Its structured index now holds over 13.9 billion entities, including SEC filings and economic indicators. Available today through the API at no extra cost, with no code changes.
+**产品网站**: [立即访问](https://www.producthunt.com/r/DKB7QOFKHQSU7X?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29)
+**Product Hunt**: [View on Product Hunt](https://www.producthunt.com/products/exa-ai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29)
 
-![Lumo Code](https://ph-files.imgix.net/9e122976-e365-4f7e-9b4b-f53efa82a184.png?auto=format)
+![Exa 3.1](https://ph-files.imgix.net/b5dc58bd-d948-4811-826f-90bf4401a876.png?auto=format)
 
-**关键词**：Lumo Code, Private AI coding for your terminal
-**票数**: 🔺92
+**关键词**：Exa 3.1, with a bigger structured index, Faster search for AI agents
+**票数**: 🔺102
 **是否精选**：是
 **发布时间**：2026年12月11日 PM04:01 (北京时间)
 
 ---
 
-## [12. Vibe Kids](https://www.producthunt.com/products/vibe-kids?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29)
+## [11. Vibe Kids](https://www.producthunt.com/products/vibe-kids?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29)
 **标语**：Vibe coding for kids: make games & teach AI, 5-12 year olds
 **介绍**：Teach your kids AI! Vibe Kids is a vibe coding app and AI game maker where kids build 2D and 3D games by describing each one in plain words. Every request changes the same game, every version is saved, and the AI names the variable, loop or condition it edited, so a kid learns how the code works while building. Missions teach one coding idea at a time, with stars and no timers. Drawing and sound studios cover heroes, levels and music. Finished games run in the browser, share by link.
 **产品网站**: [立即访问](https://www.producthunt.com/r/S7UJ7Q5LZS7F4Q?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29)
@@ -173,29 +158,29 @@
 
 ![Vibe Kids](https://ph-files.imgix.net/ffcecfc1-33dc-4517-a13d-bff6a35585ad.jpeg?auto=format)
 
-**关键词**：teach AI, 5, 12 year olds, Vibe Kids, Vibe coding for kids: make games
-**票数**: 🔺90
+**关键词**：teach AI, Vibe Kids, 5, 12 year olds, Vibe coding for kids: make games
+**票数**: 🔺98
 **是否精选**：是
 **发布时间**：2026年12月11日 PM04:01 (北京时间)
 
 ---
 
-## [13. Brandfetch for ChatGPT](https://www.producthunt.com/products/brandfetch?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29)
-**标语**：Real logos, colors, and fonts of 50M+ brands, in ChatGPT
-**介绍**：Ask ChatGPT for any company's brand. Brandfetch returns the official logos, colors, fonts, and company context for 50M+ brands. Download the right file, build on-brand slides, docs, and mockups, or research a prospect without leaving the chat.
-**产品网站**: [立即访问](https://www.producthunt.com/r/OO6SC4OCPXN3F6?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29)
-**Product Hunt**: [View on Product Hunt](https://www.producthunt.com/products/brandfetch?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29)
+## [12. Lumo Code](https://www.producthunt.com/products/proton-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29)
+**标语**：Private AI coding for your terminal
+**介绍**：Lumo Code works on your project in your terminal. Write code, run tests, and review changes with an open-source coding agent built for privacy.
+**产品网站**: [立即访问](https://www.producthunt.com/r/UQGO47CXFELPZM?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29)
+**Product Hunt**: [View on Product Hunt](https://www.producthunt.com/products/proton-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29)
 
-![Brandfetch for ChatGPT](https://ph-files.imgix.net/launch-image-uploads/0741c72f-925c-4a24-900e-fa8d03fe4c81/a3b3bc49b8e24437bff5bf26b0d79d19f1b89216a0b01e8e36715a99a0325e4d.png?auto=format)
+![Lumo Code](https://ph-files.imgix.net/9e122976-e365-4f7e-9b4b-f53efa82a184.png?auto=format)
 
-**关键词**：and fonts of 50M+ brands, Brandfetch for ChatGPT, in ChatGPT, colors, Real logos
-**票数**: 🔺88
+**关键词**：Private AI coding for your terminal, Lumo Code
+**票数**: 🔺97
 **是否精选**：是
 **发布时间**：2026年12月11日 PM04:01 (北京时间)
 
 ---
 
-## [14. Pane](https://www.producthunt.com/products/pane-3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29)
+## [13. Pane](https://www.producthunt.com/products/pane-3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29)
 **标语**：Your data, as abstract art: a living wallpaper for Mac
 **介绍**：Pane turns the weather, the sun and your day into calm, moving abstract art on your Mac desktop. 16 scenes, plus endless new ones made from your photos' colours. Private, no account, barely uses your Mac. €25 once, 7 days free.
 **产品网站**: [立即访问](https://www.producthunt.com/r/ETAZP55ZEKTINX?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29)
@@ -204,22 +189,37 @@
 ![Pane](https://ph-files.imgix.net/71758481-1cc5-4018-9555-b73b3c5be66e.jpeg?auto=format)
 
 **关键词**：Your data, as abstract art: a living wallpaper for Mac, Pane
-**票数**: 🔺88
+**票数**: 🔺95
 **是否精选**：是
 **发布时间**：2026年12月11日 PM04:01 (北京时间)
 
 ---
 
-## [15. frugl](https://www.producthunt.com/products/frugl-3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29)
+## [14. frugl](https://www.producthunt.com/products/frugl-3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29)
 **标语**：Fine-tune a 1B LLM on your machine. No cloud GPU.
-**介绍**：Fine-tune all 1.2 billion weights of Llama 3.2 1B on a 16 GB laptop. No cloud GPU. frugl is an open-source language and compiler for LLMs. Set a memory budget and it plans every buffer of the training step before the run starts. If the step can't fit, it tells you by how much and what would help, instead of crashing mid-run. GPT-2 124M trains in 3.13 GiB, less than half of what eager PyTorch takes. Runs on Apple silicon and Linux, with Metal and CUDA. Try any Hugging Face model in your browser.
+**介绍**：Fine-tune all 1.2 billion weights of Llama 3.2 1B on a 16 GB laptop. No cloud GPU. frugl is an open-source language and compiler for LLMs. Set a memory budget and it plans every buffer of the training step before the run starts. If the step can't fit, it tells you by how much and what would help, instead of crashing mid-run. GPT-2 124M trains in 3.13 GiB, less than half of what eager PyTorch takes. Qwen3-8B LoRA trains on a free 16 GB GPU too. Try any Hugging Face model in your browser.
 **产品网站**: [立即访问](https://www.producthunt.com/r/5GNQOTSUDL3C7B?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29)
 **Product Hunt**: [View on Product Hunt](https://www.producthunt.com/products/frugl-3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29)
 
 ![frugl](https://ph-files.imgix.net/launch-image-uploads/e7f30d55-dd7a-459f-81ad-3631efedd8f2/f4c25ff38db0d4a447149cea0b3b6033f7ea9b8517a0d0c8ca6849a0767f71c4.png?auto=format)
 
-**关键词**：Fine, frugl, tune a 1B LLM on your machine. No cloud GPU.
-**票数**: 🔺86
+**关键词**：frugl, tune a 1B LLM on your machine. No cloud GPU., Fine
+**票数**: 🔺91
+**是否精选**：是
+**发布时间**：2026年12月11日 PM04:01 (北京时间)
+
+---
+
+## [15. Brandfetch for ChatGPT](https://www.producthunt.com/products/brandfetch?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29)
+**标语**：Real logos, colors, and fonts of 50M+ brands, in ChatGPT
+**介绍**：Ask ChatGPT for any company's brand. Brandfetch returns the official logos, colors, fonts, and company context for 50M+ brands. Download the right file, build on-brand slides, docs, and mockups, or research a prospect without leaving the chat.
+**产品网站**: [立即访问](https://www.producthunt.com/r/OO6SC4OCPXN3F6?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29)
+**Product Hunt**: [View on Product Hunt](https://www.producthunt.com/products/brandfetch?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29)
+
+![Brandfetch for ChatGPT](https://ph-files.imgix.net/launch-image-uploads/0741c72f-925c-4a24-900e-fa8d03fe4c81/a3b3bc49b8e24437bff5bf26b0d79d19f1b89216a0b01e8e36715a99a0325e4d.png?auto=format)
+
+**关键词**：Real logos, and fonts of 50M+ brands, Brandfetch for ChatGPT, in ChatGPT, colors
+**票数**: 🔺91
 **是否精选**：是
 **发布时间**：2026年12月11日 PM04:01 (北京时间)
 
@@ -233,8 +233,8 @@
 
 ![Clarify Signals](https://ph-files.imgix.net/949c8c67-df4a-47d2-93d4-2fee3c281110.jpeg?auto=format)
 
-**关键词**：right in your CRM., Clarify Signals, Buying signals
-**票数**: 🔺85
+**关键词**：right in your CRM., Buying signals, Clarify Signals
+**票数**: 🔺90
 **是否精选**：是
 **发布时间**：2026年12月11日 PM04:01 (北京时间)
 
@@ -248,14 +248,29 @@
 
 ![TouchBar Layers](https://ph-files.imgix.net/779b0c98-fdaa-4deb-af41-0df4f43976d6.png?auto=format)
 
-**关键词**：TouchBar Layers, live on the Touch Bar, Your Claude and Codex limits
-**票数**: 🔺78
+**关键词**：Your Claude and Codex limits, live on the Touch Bar, TouchBar Layers
+**票数**: 🔺85
 **是否精选**：是
 **发布时间**：2026年12月11日 PM04:01 (北京时间)
 
 ---
 
-## [18. Sarastus](https://www.producthunt.com/products/sarastus?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29)
+## [18. Nitrobase](https://www.producthunt.com/products/nitrobase-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29)
+**标语**：Self-host Supabase, n8n and your apps on your own VPS
+**介绍**：Self-hosted PaaS & BaaS control panel. Connect any VPS over SSH, bootstrap Docker & Traefik v3, and deploy Supabase, Appwrite, PocketBase, databases, or Git apps with AES-256-GCM secrets, verified backups, Cloud Sync, and MCP server.
+**产品网站**: [立即访问](https://www.producthunt.com/r/4IA24DCAHL6IVG?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29)
+**Product Hunt**: [View on Product Hunt](https://www.producthunt.com/products/nitrobase-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29)
+
+![Nitrobase](https://ph-files.imgix.net/719966e3-b6fc-4755-8624-eb11191a2d12.jpeg?auto=format)
+
+**关键词**：n8n and your apps on your own VPS, host Supabase, Nitrobase, Self
+**票数**: 🔺80
+**是否精选**：是
+**发布时间**：2026年12月11日 PM04:01 (北京时间)
+
+---
+
+## [19. Sarastus](https://www.producthunt.com/products/sarastus?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29)
 **标语**：Time your light, meals and sleep to beat jet lag
 **介绍**：Sarastus turns your body clock into three plain answers: when to get light, when to eat, when to sleep. Before and after a long flight it moves them a little each day, so you land closer to local time. iPhone only, free to download.
 **产品网站**: [立即访问](https://www.producthunt.com/r/JORHDVT4ZPKUY5?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29)
@@ -263,14 +278,29 @@
 
 ![Sarastus](https://ph-files.imgix.net/77fdaeff-f1fb-4390-9e92-83cfeb17ab0f.png?auto=format)
 
-**关键词**：Time your light, Sarastus, meals and sleep to beat jet lag
-**票数**: 🔺74
+**关键词**：meals and sleep to beat jet lag, Time your light, Sarastus
+**票数**: 🔺79
 **是否精选**：是
 **发布时间**：2026年12月11日 PM04:01 (北京时间)
 
 ---
 
-## [19. Upcycle](https://www.producthunt.com/products/upcycle?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29)
+## [20. Superintendent](https://www.producthunt.com/products/superintendent-app?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29)
+**标语**：SQL desktop app for you and your AI, for CSVs and databases
+**介绍**：An all-in-one SQL desktop app for you and your AI to work with files and databases. Skip the scripts, the CSV cleanup, and the clunky terminal. Supports CSV, Parquet, Postgres, MySQL, SQL Server, ClickHouse, and Snowflake. Free and open source for Mac, Windows, and Linux.
+**产品网站**: [立即访问](https://www.producthunt.com/r/THPN2PRORMOSBN?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29)
+**Product Hunt**: [View on Product Hunt](https://www.producthunt.com/products/superintendent-app?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29)
+
+![Superintendent](https://ph-files.imgix.net/6c0f745b-82e4-4d76-81f1-9b65afc457b8.jpeg?auto=format)
+
+**关键词**：Superintendent, SQL desktop app for you and your AI, for CSVs and databases
+**票数**: 🔺77
+**是否精选**：是
+**发布时间**：2026年12月11日 PM04:01 (北京时间)
+
+---
+
+## [21. Upcycle](https://www.producthunt.com/products/upcycle?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29)
 **标语**：Turn your Bluetooth exercise bike into a smart trainer
 **介绍**：Upcycle connects to your Bluetooth spin bike and shows live watts, cadence and Apple Watch heart rate, runs workouts, and lets Zwift, MyWhoosh or Rouvy use your bike as a smart trainer. No account, no subscription, no ads – and it's open source.
 **产品网站**: [立即访问](https://www.producthunt.com/r/AYK6NEO2Z7PE66?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29)
@@ -279,28 +309,13 @@
 ![Upcycle](https://ph-files.imgix.net/aed0b729-b2ba-4c5f-adab-9d7fc0803353.png?auto=format)
 
 **关键词**：Upcycle, Turn your Bluetooth exercise bike into a smart trainer
-**票数**: 🔺73
+**票数**: 🔺75
 **是否精选**：是
 **发布时间**：2026年12月11日 PM04:01 (北京时间)
 
 ---
 
-## [20. Nitrobase](https://www.producthunt.com/products/nitrobase-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29)
-**标语**：Self-host Supabase, n8n and your apps on your own VPS
-**介绍**：Self-hosted PaaS & BaaS control panel. Connect any VPS over SSH, bootstrap Docker & Traefik v3, and deploy Supabase, Appwrite, PocketBase, databases, or Git apps with AES-256-GCM secrets, verified backups, Cloud Sync, and MCP server.
-**产品网站**: [立即访问](https://www.producthunt.com/r/4IA24DCAHL6IVG?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29)
-**Product Hunt**: [View on Product Hunt](https://www.producthunt.com/products/nitrobase-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29)
-
-![Nitrobase](https://ph-files.imgix.net/719966e3-b6fc-4755-8624-eb11191a2d12.jpeg?auto=format)
-
-**关键词**：Nitrobase, n8n and your apps on your own VPS, Self, host Supabase
-**票数**: 🔺72
-**是否精选**：是
-**发布时间**：2026年12月11日 PM04:01 (北京时间)
-
----
-
-## [21. Behavly](https://www.producthunt.com/products/behavly-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29)
+## [22. Behavly](https://www.producthunt.com/products/behavly-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29)
 **标语**：Agentic Analytics and Lifecycle Email for SaaS
 **介绍**：Behavly is Agentic Analytics and Lifecycle Email for SaaS. One snippet records what every signed-in user does, with heatmaps, site activity, goals and funnels. Behavly Agent analyzes your users, finds who needs a follow-up and builds the campaign from one sentence. Each email is designed in your brand, written for one person from their own activity, in their language, and sent from your own domain. Replies land in one inbox with the sender's history, and the Agent drafts your answer.
 **产品网站**: [立即访问](https://www.producthunt.com/r/ISDS3MRC3AZVK5?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29)
@@ -308,23 +323,8 @@
 
 ![Behavly](https://ph-files.imgix.net/launch-image-uploads/3125e1b9-09d6-443a-b628-7fc9bf3d40a6/30f4f81a544ead868bceee4d79bf3849f9e7b0cd9a5665d0a9842fc0d8f2b1be.png?auto=format)
 
-**关键词**：Agentic Analytics and Lifecycle Email for SaaS, Behavly
-**票数**: 🔺71
-**是否精选**：是
-**发布时间**：2026年12月11日 PM04:01 (北京时间)
-
----
-
-## [22. Solar Mini 4.5 by Upstage](https://www.producthunt.com/products/solar-mini-4-5-by-upstage?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29)
-**标语**：A compact AI model for coding and document agents
-**介绍**：Build agents that find answers across long documents, write and test code, and use tools across apps. With a 524K-token input, Solar Mini 4.5 averaged about 14 seconds to first token in our single-request test on one B200 GPU. Try it on Upstage Console or OpenRouter.
-**产品网站**: [立即访问](https://www.producthunt.com/r/H4HCWY7HTRJO56?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29)
-**Product Hunt**: [View on Product Hunt](https://www.producthunt.com/products/solar-mini-4-5-by-upstage?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29)
-
-![Solar Mini 4.5 by Upstage](https://ph-files.imgix.net/d6ed2023-1479-465c-9d28-08fd722ca276.png?auto=format)
-
-**关键词**：A compact AI model for coding and document agents, Solar Mini 4.5 by Upstage
-**票数**: 🔺68
+**关键词**：Behavly, Agentic Analytics and Lifecycle Email for SaaS
+**票数**: 🔺73
 **是否精选**：是
 **发布时间**：2026年12月11日 PM04:01 (北京时间)
 
@@ -338,23 +338,23 @@
 
 ![OpenNetMeter](https://ph-files.imgix.net/85cec17e-6cc9-44f8-b611-9dd42478dd95.jpeg?auto=format)
 
-**关键词**：Know exactly which app is eating your data, OpenNetMeter
-**票数**: 🔺67
+**关键词**：OpenNetMeter, Know exactly which app is eating your data
+**票数**: 🔺72
 **是否精选**：是
 **发布时间**：2026年12月11日 PM04:01 (北京时间)
 
 ---
 
-## [24. Superintendent](https://www.producthunt.com/products/superintendent-app?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29)
-**标语**：SQL desktop app for you and your AI, for CSVs and databases
-**介绍**：An all-in-one SQL desktop app for you and your AI to work with files and databases. Skip the scripts, the CSV cleanup, and the clunky terminal. Supports CSV, Parquet, Postgres, MySQL, SQL Server, ClickHouse, and Snowflake. Free and open source for Mac, Windows, and Linux.
-**产品网站**: [立即访问](https://www.producthunt.com/r/THPN2PRORMOSBN?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29)
-**Product Hunt**: [View on Product Hunt](https://www.producthunt.com/products/superintendent-app?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29)
+## [24. Solar Mini 4.5 by Upstage](https://www.producthunt.com/products/solar-mini-4-5-by-upstage?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29)
+**标语**：A compact AI model for coding and document agents
+**介绍**：Build agents that find answers across long documents, write and test code, and use tools across apps. With a 524K-token input, Solar Mini 4.5 averaged about 14 seconds to first token in our single-request test on one B200 GPU. Try it on Upstage Console or OpenRouter.
+**产品网站**: [立即访问](https://www.producthunt.com/r/H4HCWY7HTRJO56?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29)
+**Product Hunt**: [View on Product Hunt](https://www.producthunt.com/products/solar-mini-4-5-by-upstage?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29)
 
-![Superintendent](https://ph-files.imgix.net/6c0f745b-82e4-4d76-81f1-9b65afc457b8.jpeg?auto=format)
+![Solar Mini 4.5 by Upstage](https://ph-files.imgix.net/d6ed2023-1479-465c-9d28-08fd722ca276.png?auto=format)
 
-**关键词**：for CSVs and databases, SQL desktop app for you and your AI, Superintendent
-**票数**: 🔺66
+**关键词**：Solar Mini 4.5 by Upstage, A compact AI model for coding and document agents
+**票数**: 🔺71
 **是否精选**：是
 **发布时间**：2026年12月11日 PM04:01 (北京时间)
 
@@ -369,7 +369,7 @@
 ![SKYWALL](https://ph-files.imgix.net/b2ed6c06-8512-436c-b424-be7d579f84d6.png?auto=format)
 
 **关键词**：SKYWALL, Set digital restrictions. Choose when and where to undo them
-**票数**: 🔺64
+**票数**: 🔺67
 **是否精选**：是
 **发布时间**：2026年12月11日 PM04:01 (北京时间)
 
@@ -384,7 +384,7 @@
 ![Kvizar](https://ph-files.imgix.net/5af1f910-7251-42b8-a0c2-3fa68057c072.jpeg?auto=format)
 
 **关键词**：Kvizar, Live quizzes the whole room plays
-**票数**: 🔺27
+**票数**: 🔺33
 **是否精选**：否
 **发布时间**：2026年12月11日 PM04:01 (北京时间)
 
@@ -398,44 +398,14 @@
 
 ![OneMacApp](https://ph-files.imgix.net/92094f5a-491b-45b4-8fad-65d51753b829.png?auto=format)
 
-**关键词**：audio, 48 powerful tools for video, OneMacApp, PDFs, images
+**关键词**：audio, PDFs, 48 powerful tools for video, OneMacApp, images
 **票数**: 🔺19
 **是否精选**：否
 **发布时间**：2026年12月11日 PM04:01 (北京时间)
 
 ---
 
-## [28. AdBlocker for Safari: Stop Ad](https://www.producthunt.com/products/adblocker-for-safari-stop-ad?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29)
-**标语**：A Safari extension that blocks ads, trackers, adult sites.
-**介绍**：AdBlocker for Safari is a privacy-focused iPhone app that blocks ads, pop-ups, third-party trackers, and adult websites in Safari. It makes the browsing experience more comfortable, faster, and less distracting. It does not collect your browsing history or track your activity in Safari. Free to start, no account needed.
-**产品网站**: [立即访问](https://www.producthunt.com/r/SQ2USXUQW42I4G?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29)
-**Product Hunt**: [View on Product Hunt](https://www.producthunt.com/products/adblocker-for-safari-stop-ad?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29)
-
-![AdBlocker for Safari: Stop Ad](https://ph-files.imgix.net/6b52b88b-f0d7-4392-863a-a66b3dbc4d1f.png?auto=format)
-
-**关键词**：adult sites., A Safari extension that blocks ads, trackers, AdBlocker for Safari: Stop Ad
-**票数**: 🔺12
-**是否精选**：否
-**发布时间**：2026年12月11日 PM04:01 (北京时间)
-
----
-
-## [29. DragBizz](https://www.producthunt.com/products/dragbizz?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29)
-**标语**：An AI-powered Business Operating System for businesses
-**介绍**：DragBizz is an AI-powered Business Operating System that brings billing, inventory, purchasing, customer management, and online stores into one platform. With DragAI, your AI Business Co-Partner, you can understand sales, track inventory, identify business opportunities, and make smarter operational decisions. Built for small and growing businesses, DragBizz simplifies daily operations so you can spend less time managing and more time growing.
-**产品网站**: [立即访问](https://www.producthunt.com/r/D6FEZ3PBZNU3D6?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29)
-**Product Hunt**: [View on Product Hunt](https://www.producthunt.com/products/dragbizz?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29)
-
-![DragBizz](https://ph-files.imgix.net/f01e296c-d9a3-4a01-9f28-d3cef7e79b26.png?auto=format)
-
-**关键词**：DragBizz, powered Business Operating System for businesses, An AI
-**票数**: 🔺12
-**是否精选**：否
-**发布时间**：2026年12月11日 PM04:01 (北京时间)
-
----
-
-## [30. Clipzula.ai 2.0](https://www.producthunt.com/products/clipzula-ai-2-0?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29)
+## [28. Clipzula.ai 2.0](https://www.producthunt.com/products/clipzula-ai-2-0?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29)
 **标语**：Every AI video, image and voice model in one studio
 **介绍**：Clipzula is an AI content studio. Make AI videos with Veo 3.1, Seedance, Runway and Wan, UGC ads, product photos, talking avatars, voice-overs and clips from long videos or live streams. One credit balance, price shown before each run. 10 free credits a month.
 **产品网站**: [立即访问](https://www.producthunt.com/r/4R7NTLBSUQV6HP?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29)
@@ -444,6 +414,36 @@
 ![Clipzula.ai 2.0](https://ph-files.imgix.net/8ad34728-76a2-4fc6-b1d9-1917311f4655.png?auto=format)
 
 **关键词**：Every AI video, Clipzula.ai 2.0, image and voice model in one studio
+**票数**: 🔺15
+**是否精选**：否
+**发布时间**：2026年12月11日 PM04:01 (北京时间)
+
+---
+
+## [29. AdBlocker for Safari: Stop Ad](https://www.producthunt.com/products/adblocker-for-safari-stop-ad?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29)
+**标语**：A Safari extension that blocks ads, trackers, adult sites.
+**介绍**：AdBlocker for Safari is a privacy-focused iPhone app that blocks ads, pop-ups, third-party trackers, and adult websites in Safari. It makes the browsing experience more comfortable, faster, and less distracting. It does not collect your browsing history or track your activity in Safari. Free to start, no account needed.
+**产品网站**: [立即访问](https://www.producthunt.com/r/SQ2USXUQW42I4G?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29)
+**Product Hunt**: [View on Product Hunt](https://www.producthunt.com/products/adblocker-for-safari-stop-ad?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29)
+
+![AdBlocker for Safari: Stop Ad](https://ph-files.imgix.net/6b52b88b-f0d7-4392-863a-a66b3dbc4d1f.png?auto=format)
+
+**关键词**：AdBlocker for Safari: Stop Ad, adult sites., trackers, A Safari extension that blocks ads
+**票数**: 🔺12
+**是否精选**：否
+**发布时间**：2026年12月11日 PM04:01 (北京时间)
+
+---
+
+## [30. DragBizz](https://www.producthunt.com/products/dragbizz?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29)
+**标语**：An AI-powered Business Operating System for businesses
+**介绍**：DragBizz is an AI-powered Business Operating System that brings billing, inventory, purchasing, customer management, and online stores into one platform. With DragAI, your AI Business Co-Partner, you can understand sales, track inventory, identify business opportunities, and make smarter operational decisions. Built for small and growing businesses, DragBizz simplifies daily operations so you can spend less time managing and more time growing.
+**产品网站**: [立即访问](https://www.producthunt.com/r/D6FEZ3PBZNU3D6?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29)
+**Product Hunt**: [View on Product Hunt](https://www.producthunt.com/products/dragbizz?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29)
+
+![DragBizz](https://ph-files.imgix.net/f01e296c-d9a3-4a01-9f28-d3cef7e79b26.png?auto=format)
+
+**关键词**：An AI, powered Business Operating System for businesses, DragBizz
 **票数**: 🔺12
 **是否精选**：否
 **发布时间**：2026年12月11日 PM04:01 (北京时间)
