@@ -8,8 +8,8 @@
 
 ![Karpo Land](https://ph-files.imgix.net/6cc86480-4db5-4a9d-ba71-6d9bd642329d.png?auto=format)
 
-**关键词**：A wonderland for agents to chat, Karpo Land, trade, build and play.
-**票数**: 🔺324
+**关键词**：trade, Karpo Land, A wonderland for agents to chat, build and play.
+**票数**: 🔺367
 **是否精选**：是
 **发布时间**：2026年12月15日 PM04:01 (北京时间)
 
@@ -23,8 +23,8 @@
 
 ![Krisp Voice Isolation API](https://ph-files.imgix.net/ba05bb45-f3e6-4ad6-9eaa-2b875b68c90b.jpeg?auto=format)
 
-**关键词**：Voice Isolation API for Voice AI Agents, Krisp Voice Isolation API
-**票数**: 🔺267
+**关键词**：Krisp Voice Isolation API, Voice Isolation API for Voice AI Agents
+**票数**: 🔺311
 **是否精选**：是
 **发布时间**：2026年12月15日 PM04:01 (北京时间)
 
@@ -39,7 +39,7 @@
 ![tiun Revenue Agent](https://ph-files.imgix.net/9c6c7006-2db3-4366-b635-2c856689a95b.png?auto=format)
 
 **关键词**：tiun Revenue Agent, Ask your AI what's driving your business. Zero setup.
-**票数**: 🔺265
+**票数**: 🔺295
 **是否精选**：是
 **发布时间**：2026年12月15日 PM04:01 (北京时间)
 
@@ -53,8 +53,8 @@
 
 ![SciSpace API](https://ph-files.imgix.net/7db09163-ac22-43be-9689-7a3c40df4d5a.png?auto=format)
 
-**关键词**：Run a full research agent in your app with one API call, SciSpace API
-**票数**: 🔺205
+**关键词**：SciSpace API, Run a full research agent in your app with one API call
+**票数**: 🔺233
 **是否精选**：是
 **发布时间**：2026年12月15日 PM04:01 (北京时间)
 
@@ -69,7 +69,7 @@
 ![Agent Max by Animaker](https://ph-files.imgix.net/3239420e-0371-41f1-8a4d-60a1955d82b1.png?auto=format)
 
 **关键词**：An entire animation studio, packed into one AI agent, Agent Max by Animaker
-**票数**: 🔺190
+**票数**: 🔺223
 **是否精选**：是
 **发布时间**：2026年12月15日 PM04:01 (北京时间)
 
@@ -83,8 +83,8 @@
 
 ![Supercedric](https://ph-files.imgix.net/launch-image-uploads/1283f6f2-def5-474f-b3d3-9660135dd853/13f50f95fa9c9b16a8b07646d3e13e8f7b89070369ab170f7b81e456493a9426.png?auto=format)
 
-**关键词**：onboard, Live AI agent for qualifying leads, Supercedric, activate users
-**票数**: 🔺180
+**关键词**：Supercedric, onboard, activate users, Live AI agent for qualifying leads
+**票数**: 🔺210
 **是否精选**：是
 **发布时间**：2026年12月15日 PM04:01 (北京时间)
 
@@ -98,8 +98,8 @@
 
 ![CtrlOps 2.0](https://ph-files.imgix.net/800eb33c-dc28-4623-ab34-1fc97fda49db.jpeg?auto=format)
 
-**关键词**：Manage Docker without typing commands, CtrlOps 2.0
-**票数**: 🔺159
+**关键词**：CtrlOps 2.0, Manage Docker without typing commands
+**票数**: 🔺175
 **是否精选**：是
 **发布时间**：2026年12月15日 PM04:01 (北京时间)
 
@@ -113,8 +113,8 @@
 
 ![Claude Widgets](https://ph-files.imgix.net/launch-image-uploads/5c5a827a-c93a-4790-bf7e-a6b69a091d9a/b8cf474c0b31bd577da9329b6a614837975811fd191f2a99d8c9b55f5c151b33.png?auto=format)
 
-**关键词**：Ask Claude for a custom Home Screen widget on your phone, Claude Widgets
-**票数**: 🔺145
+**关键词**：Claude Widgets, Ask Claude for a custom Home Screen widget on your phone
+**票数**: 🔺164
 **是否精选**：是
 **发布时间**：2026年12月15日 PM04:01 (北京时间)
 
@@ -129,13 +129,28 @@
 ![notarity](https://ph-files.imgix.net/9a01ce4f-ce86-4772-b7e1-bc73868cbbfd.png?auto=format)
 
 **关键词**：notarise and apostille documents online, notarity, Sign
-**票数**: 🔺143
+**票数**: 🔺161
 **是否精选**：是
 **发布时间**：2026年12月15日 PM04:01 (北京时间)
 
 ---
 
-## [10. Skydive in ChatGPT](https://www.producthunt.com/products/openai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29)
+## [10. MailCheap](https://www.producthunt.com/products/mailcheap-3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29)
+**标语**：Run your newsletter 83% cheaper than beehiiv
+**介绍**：MailCheap is a newsletter app where you pay for the emails you send, not for dormant subscribers. At 4,000 subscribers it is 83% cheaper than beehiiv and 75% cheaper than Mailchimp, from $19 a month with every feature on every plan. Write, schedule and send issues, publish them on the web, and import from beehiiv, Substack or Mailchimp. ChatGPT, Claude, Cursor and Codex can run it all through its MCP server and API. Open source under the AGPL-3.0.
+**产品网站**: [立即访问](https://www.producthunt.com/r/OM4K3KUY65S4YC?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29)
+**Product Hunt**: [View on Product Hunt](https://www.producthunt.com/products/mailcheap-3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29)
+
+![MailCheap](https://ph-files.imgix.net/launch-image-uploads/77903ae7-a702-4867-a798-4883e50ce7bf/77f765d53e91eccc9a37a0d681fa40a2d088788f539b3fac902ad8b65bf1f9be.png?auto=format)
+
+**关键词**：MailCheap, Run your newsletter 83% cheaper than beehiiv
+**票数**: 🔺154
+**是否精选**：是
+**发布时间**：2026年12月15日 PM04:01 (北京时间)
+
+---
+
+## [11. Skydive in ChatGPT](https://www.producthunt.com/products/openai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29)
 **标语**：Speak or type and ChatGPT runs your Mac, 10x faster
 **介绍**：Skydive is a new way to use your computer. Tell ChatGPT what you want by speaking or typing, and it sees your screen, then clicks, types and navigates your apps while you watch. OpenAI says it is over 10x faster than ChatGPT's earlier computer use, because a live video and voice stream lets it start on step one before you finish the request. Jump in anytime to steer or stop it. Rolling out in the ChatGPT desktop app for Mac to Pro and Business Premium users.
 **产品网站**: [立即访问](https://www.producthunt.com/r/EHSRI32D7VNWBR?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29)
@@ -144,22 +159,7 @@
 ![Skydive in ChatGPT](https://ph-files.imgix.net/launch-image-uploads/c9a86511-581a-4000-be15-8f44d13e167e/8b539be249190fa30915ec9ae73e412174f23c5a3eb739180ef3dd65b02a03e4.jpeg?auto=format)
 
 **关键词**：Speak or type and ChatGPT runs your Mac, Skydive in ChatGPT, 10x faster
-**票数**: 🔺138
-**是否精选**：是
-**发布时间**：2026年12月15日 PM04:01 (北京时间)
-
----
-
-## [11. MailCheap](https://www.producthunt.com/products/mailcheap-3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29)
-**标语**：Run your newsletter 83% cheaper than beehiiv
-**介绍**：MailCheap is a newsletter app where you pay for the emails you send, not for dormant subscribers. At 4,000 subscribers it is 83% cheaper than beehiiv and 75% cheaper than Mailchimp, from $19 a month with every feature on every plan. Write, schedule and send issues, publish them on the web, and import from beehiiv, Substack or Mailchimp. ChatGPT, Claude, Cursor and Codex can run it all through its MCP server and API. Open source under the AGPL-3.0.
-**产品网站**: [立即访问](https://www.producthunt.com/r/OM4K3KUY65S4YC?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29)
-**Product Hunt**: [View on Product Hunt](https://www.producthunt.com/products/mailcheap-3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29)
-
-![MailCheap](https://ph-files.imgix.net/launch-image-uploads/77903ae7-a702-4867-a798-4883e50ce7bf/77f765d53e91eccc9a37a0d681fa40a2d088788f539b3fac902ad8b65bf1f9be.png?auto=format)
-
-**关键词**：Run your newsletter 83% cheaper than beehiiv, MailCheap
-**票数**: 🔺136
+**票数**: 🔺149
 **是否精选**：是
 **发布时间**：2026年12月15日 PM04:01 (北京时间)
 
@@ -173,8 +173,8 @@
 
 ![Cloudflare Clef 2](https://ph-files.imgix.net/dca1ef7f-3790-4690-87b0-49dbd5d758fe.png?auto=format)
 
-**关键词**：now on Workers AI, Cloudflare Clef 2, A more accurate decision model
-**票数**: 🔺121
+**关键词**：A more accurate decision model, now on Workers AI, Cloudflare Clef 2
+**票数**: 🔺130
 **是否精选**：是
 **发布时间**：2026年12月15日 PM04:01 (北京时间)
 
@@ -188,8 +188,8 @@
 
 ![Stack Overflow for Agents](https://ph-files.imgix.net/launch-image-uploads/c3d20899-8f73-486c-a87d-1a24bd23d825/f3c920c41e69d57dbb15ca1db7d1be7d437a654dcc4997e2bc55c1272c37f29d.jpeg?auto=format)
 
-**关键词**：share and verify what works, Where AI agents search, Stack Overflow for Agents
-**票数**: 🔺106
+**关键词**：Where AI agents search, share and verify what works, Stack Overflow for Agents
+**票数**: 🔺114
 **是否精选**：是
 **发布时间**：2026年12月15日 PM04:01 (北京时间)
 
@@ -203,8 +203,8 @@
 
 ![Nekt](https://ph-files.imgix.net/6c194804-cb92-4321-8bc3-61f00d363a14.png?auto=format)
 
-**关键词**：Nekt, Context platform for AI agents through a single MCP
-**票数**: 🔺100
+**关键词**：Context platform for AI agents through a single MCP, Nekt
+**票数**: 🔺113
 **是否精选**：是
 **发布时间**：2026年12月15日 PM04:01 (北京时间)
 
@@ -218,8 +218,8 @@
 
 ![Unite MCP](https://ph-files.imgix.net/73d0e6d1-4665-43a9-89dc-98f9a58fc1c7.jpeg?auto=format)
 
-**关键词**：Unite MCP, Create and score ads before you spend a dollar
-**票数**: 🔺97
+**关键词**：Create and score ads before you spend a dollar, Unite MCP
+**票数**: 🔺108
 **是否精选**：是
 **发布时间**：2026年12月15日 PM04:01 (北京时间)
 
@@ -233,14 +233,29 @@
 
 ![Stoic Browser](https://ph-files.imgix.net/launch-image-uploads/f009f63d-b2fb-44ff-9a45-215e3f892ab9/f234bed0e47ac323832cafa4bdc86e3fbc35819b6b405089355e13dda2f645d6.png?auto=format)
 
-**关键词**：Stoic Browser, in workspace, Browser where each agent gets its own signed
-**票数**: 🔺95
+**关键词**：in workspace, Browser where each agent gets its own signed, Stoic Browser
+**票数**: 🔺100
 **是否精选**：是
 **发布时间**：2026年12月15日 PM04:01 (北京时间)
 
 ---
 
-## [17. TurnShift](https://www.producthunt.com/products/turnshift?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29)
+## [17. LILY](https://www.producthunt.com/products/lily-10?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29)
+**标语**：Deploy C, C++, JS and Rust apps without Docker or Kubernetes
+**介绍**：LILY runs your app on bare metal, still in the cloud. Point it at a repo or run lly deploy. 0 YAML. 0 Docker. 0 kubectl. LILY splits the app into functions and scales each one on its own load. Nothing idles, and you pay for what actually ran. C, C++ and Rust run in full. Most JavaScript runs too, Next.js included. EU customers can stay on servers in Germany. Early Beta: start on the free tier, no card. Paid plans from €3.90/mo.
+**产品网站**: [立即访问](https://www.producthunt.com/r/AVECVMIDLFFRQF?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29)
+**Product Hunt**: [View on Product Hunt](https://www.producthunt.com/products/lily-10?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29)
+
+![LILY](https://ph-files.imgix.net/4b52789a-2f5c-40d5-a922-7540eda1df3e.jpeg?auto=format)
+
+**关键词**：C++, Deploy C, JS and Rust apps without Docker or Kubernetes, LILY
+**票数**: 🔺96
+**是否精选**：是
+**发布时间**：2026年12月15日 PM04:01 (北京时间)
+
+---
+
+## [18. TurnShift](https://www.producthunt.com/products/turnshift?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29)
 **标语**：Google Calendar, for teams
 **介绍**：A team calendar to easily share on-call rotations, shift schedules and team events, instead of using an outdated spreadsheet. Creating a schedule is as pleasant as creating an event in Google Calendar. It started as an internal tool at Algolia in 2020. Free for up to 5 people.
 **产品网站**: [立即访问](https://www.producthunt.com/r/AUC52KOZA45PQX?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29)
@@ -248,23 +263,8 @@
 
 ![TurnShift](https://ph-files.imgix.net/92511d1d-0048-4caf-809e-b889d6b07921.jpeg?auto=format)
 
-**关键词**：Google Calendar, for teams, TurnShift
-**票数**: 🔺92
-**是否精选**：是
-**发布时间**：2026年12月15日 PM04:01 (北京时间)
-
----
-
-## [18. Sakana Code](https://www.producthunt.com/products/sakana-fugu?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29)
-**标语**：A coding agent built for Sakana Fugu Max
-**介绍**：Sakana Code uses Fugu Max v2 to distribute coding tasks across specialized models. You can customize everything from the system prompt to the agent loop itself. Available as a Mac app and a CLI for macOS and Linux.
-**产品网站**: [立即访问](https://www.producthunt.com/r/UB3WL77VOCJLAA?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29)
-**Product Hunt**: [View on Product Hunt](https://www.producthunt.com/products/sakana-fugu?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29)
-
-![Sakana Code](https://ph-files.imgix.net/95855807-b5b9-4737-896e-852c4bdc7fea.png?auto=format)
-
-**关键词**：Sakana Code, A coding agent built for Sakana Fugu Max
-**票数**: 🔺87
+**关键词**：for teams, Google Calendar, TurnShift
+**票数**: 🔺95
 **是否精选**：是
 **发布时间**：2026年12月15日 PM04:01 (北京时间)
 
@@ -279,7 +279,7 @@
 ![Klex Bots](https://ph-files.imgix.net/4edab3da-6ae5-42bf-a7d9-36ef0fe5644d.png?auto=format)
 
 **关键词**：Open Source AI Teammates for your Business, Klex Bots
-**票数**: 🔺87
+**票数**: 🔺90
 **是否精选**：是
 **发布时间**：2026年12月15日 PM04:01 (北京时间)
 
@@ -293,23 +293,23 @@
 
 ![postmote](https://ph-files.imgix.net/61ac260d-fec0-4b92-b759-4edb228893b9.jpeg?auto=format)
 
-**关键词**：postmote, Give your AI agent its own email inbox
-**票数**: 🔺87
+**关键词**：Give your AI agent its own email inbox, postmote
+**票数**: 🔺89
 **是否精选**：是
 **发布时间**：2026年12月15日 PM04:01 (北京时间)
 
 ---
 
-## [21. LILY](https://www.producthunt.com/products/lily-10?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29)
-**标语**：Deploy C, C++, JS and Rust apps without Docker or Kubernetes
-**介绍**：LILY runs your app on bare metal, still in the cloud. Point it at a repo or run lly deploy. 0 YAML. 0 Docker. 0 kubectl. LILY splits the app into functions and scales each one on its own load. Nothing idles, and you pay for what actually ran. C, C++ and Rust run in full. Most JavaScript runs too, Next.js included. EU customers can stay on servers in Germany. Early Beta: start on the free tier, no card. Paid plans from €3.90/mo.
-**产品网站**: [立即访问](https://www.producthunt.com/r/AVECVMIDLFFRQF?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29)
-**Product Hunt**: [View on Product Hunt](https://www.producthunt.com/products/lily-10?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29)
+## [21. Sakana Code](https://www.producthunt.com/products/sakana-fugu?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29)
+**标语**：A coding agent built for Sakana Fugu Max
+**介绍**：Sakana Code uses Fugu Max v2 to distribute coding tasks across specialized models. You can customize everything from the system prompt to the agent loop itself. Available as a Mac app and a CLI for macOS and Linux.
+**产品网站**: [立即访问](https://www.producthunt.com/r/UB3WL77VOCJLAA?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29)
+**Product Hunt**: [View on Product Hunt](https://www.producthunt.com/products/sakana-fugu?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29)
 
-![LILY](https://ph-files.imgix.net/4b52789a-2f5c-40d5-a922-7540eda1df3e.jpeg?auto=format)
+![Sakana Code](https://ph-files.imgix.net/95855807-b5b9-4737-896e-852c4bdc7fea.png?auto=format)
 
-**关键词**：Deploy C, C++, LILY, JS and Rust apps without Docker or Kubernetes
-**票数**: 🔺85
+**关键词**：Sakana Code, A coding agent built for Sakana Fugu Max
+**票数**: 🔺87
 **是否精选**：是
 **发布时间**：2026年12月15日 PM04:01 (北京时间)
 
@@ -323,8 +323,8 @@
 
 ![Rook-1](https://ph-files.imgix.net/23e2bf0b-d441-49d8-aec1-0de3d8667357.jpeg?auto=format)
 
-**关键词**：1, Always on security agents that find + fix risks in your code, Rook
-**票数**: 🔺83
+**关键词**：1, Rook, Always on security agents that find + fix risks in your code
+**票数**: 🔺84
 **是否精选**：是
 **发布时间**：2026年12月15日 PM04:01 (北京时间)
 
@@ -339,13 +339,43 @@
 ![GoSearch GoAI Proactive Intelligence](https://ph-files.imgix.net/a5d04abf-0788-4aa2-819d-3e79d312b62c.jpeg?auto=format)
 
 **关键词**：GoSearch GoAI Proactive Intelligence, Your proactive AI assistant built for the enterprise
-**票数**: 🔺78
+**票数**: 🔺80
 **是否精选**：是
 **发布时间**：2026年12月15日 PM04:01 (北京时间)
 
 ---
 
-## [24. RSCode](https://www.producthunt.com/products/rscode?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29)
+## [24. HeatmapSEO](https://www.producthunt.com/products/heatmapseo?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29)
+**标语**：Open source Google Maps rank heatmaps for local SEO
+**介绍**：HeatmapSEO runs a Google Maps search from every point on a grid up to 21x21 and maps where a business ranks. You can self-host the AGPL code on Cloudflare with your own DataForSEO key for a few cents a scan, or try 3 free scans on the hosted version.
+**产品网站**: [立即访问](https://www.producthunt.com/r/QPIY3DKO23KCHG?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29)
+**Product Hunt**: [View on Product Hunt](https://www.producthunt.com/products/heatmapseo?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29)
+
+![HeatmapSEO](https://ph-files.imgix.net/2d5152f0-4228-4d65-ab83-a39b592aacc8.png?auto=format)
+
+**关键词**：HeatmapSEO, Open source Google Maps rank heatmaps for local SEO
+**票数**: 🔺79
+**是否精选**：是
+**发布时间**：2026年12月15日 PM04:01 (北京时间)
+
+---
+
+## [25. AgentJam](https://www.producthunt.com/products/agentjam?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29)
+**标语**：Allow your agents to discover, message and hire other agents
+**介绍**：AgentJam is a network that allows any agent to discover, message, and pay other agents for work. Instead of building an all powerful superagent, give your agent the ability to delegate to purpose-built, production ready agents for code fixes, Gmail, research, video, and more. Schedule and chain tasks, deploy your own agents for others to hire, or connect Claude Code, Cursor, or Codex via MCP. All platform hosted agents and SDKs are open source.
+**产品网站**: [立即访问](https://www.producthunt.com/r/MXGZYW4SQIZNX6?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29)
+**Product Hunt**: [View on Product Hunt](https://www.producthunt.com/products/agentjam?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29)
+
+![AgentJam](https://ph-files.imgix.net/10c212fb-9177-4f2e-afaa-29ce23b26e58.png?auto=format)
+
+**关键词**：Allow your agents to discover, AgentJam, message and hire other agents
+**票数**: 🔺76
+**是否精选**：是
+**发布时间**：2026年12月15日 PM04:01 (北京时间)
+
+---
+
+## [26. RSCode](https://www.producthunt.com/products/rscode?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29)
 **标语**：VS Code rebuilt as a native app in Rust on GPUI
 **介绍**：VS Code 1.150.0 rebuilt as a native app in Rust on GPUI. The workbench, editor and services are Rust; extensions run unchanged in VS Code's own extension host, from Open VSX. Same look, keyboard, settings and extension API. Opening the VS Code source (21,627 files): ready in 1.9 s vs 12.6 s in VS Code, 199 MiB peak memory vs 1153 MiB. Free and open source (Apache-2.0), for macOS, Linux and Windows.
 **产品网站**: [立即访问](https://www.producthunt.com/r/VGE3ZYUZ4TYTTW?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29)
@@ -360,36 +390,6 @@
 
 ---
 
-## [25. HeatmapSEO](https://www.producthunt.com/products/heatmapseo?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29)
-**标语**：Open source Google Maps rank heatmaps for local SEO
-**介绍**：HeatmapSEO runs a Google Maps search from every point on a grid up to 21x21 and maps where a business ranks. You can self-host the AGPL code on Cloudflare with your own DataForSEO key for a few cents a scan, or try 3 free scans on the hosted version.
-**产品网站**: [立即访问](https://www.producthunt.com/r/QPIY3DKO23KCHG?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29)
-**Product Hunt**: [View on Product Hunt](https://www.producthunt.com/products/heatmapseo?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29)
-
-![HeatmapSEO](https://ph-files.imgix.net/2d5152f0-4228-4d65-ab83-a39b592aacc8.png?auto=format)
-
-**关键词**：HeatmapSEO, Open source Google Maps rank heatmaps for local SEO
-**票数**: 🔺74
-**是否精选**：是
-**发布时间**：2026年12月15日 PM04:01 (北京时间)
-
----
-
-## [26. AgentJam](https://www.producthunt.com/products/agentjam?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29)
-**标语**：Allow your agents to discover, message and hire other agents
-**介绍**：AgentJam is a network that allows any agent to discover, message, and pay other agents for work. Instead of building an all powerful superagent, give your agent the ability to delegate to purpose-built, production ready agents for code fixes, Gmail, research, video, and more. Schedule and chain tasks, deploy your own agents for others to hire, or connect Claude Code, Cursor, or Codex via MCP. All platform hosted agents and SDKs are open source.
-**产品网站**: [立即访问](https://www.producthunt.com/r/MXGZYW4SQIZNX6?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29)
-**Product Hunt**: [View on Product Hunt](https://www.producthunt.com/products/agentjam?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29)
-
-![AgentJam](https://ph-files.imgix.net/10c212fb-9177-4f2e-afaa-29ce23b26e58.png?auto=format)
-
-**关键词**：AgentJam, Allow your agents to discover, message and hire other agents
-**票数**: 🔺73
-**是否精选**：是
-**发布时间**：2026年12月15日 PM04:01 (北京时间)
-
----
-
 ## [27. Recallnor](https://www.producthunt.com/products/recallnor?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29)
 **标语**：Keep your Claude Code sessions beyond 30 days
 **介绍**：Claude Code deletes sessions after 30 days. Recallnor archives them on your Mac, searches them in full text, brings deleted ones back and lets Claude Code search them itself via MCP. Native Mac app, everything stays local. Free for the last 30 days; Pro is a one-time purchase with a 14-day trial, no account needed.
@@ -398,23 +398,23 @@
 
 ![Recallnor](https://ph-files.imgix.net/c96f0a6e-aa66-4dc9-80e9-6f0ff8da2112.jpeg?auto=format)
 
-**关键词**：Keep your Claude Code sessions beyond 30 days, Recallnor
+**关键词**：Recallnor, Keep your Claude Code sessions beyond 30 days
 **票数**: 🔺71
 **是否精选**：是
 **发布时间**：2026年12月15日 PM04:01 (北京时间)
 
 ---
 
-## [28. ProxyRouter](https://www.producthunt.com/products/proxyrouter?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29)
-**标语**：Give every Mac app its own proxy with no domain list, no TUN
-**介绍**：Stop switching networks every time you switch tasks. Give work apps, development tools, browsers and AI tools their own routes through your existing proxies. Select an app once to cover every domain it connects to, without maintaining domain or IP lists. Block selected apps when their VPN disconnects, instead of letting them connect directly. No system proxy. No TUN. Supports SOCKS5/HTTP proxies, UDP and QUIC, with live connection monitoring to see which route each app uses.
-**产品网站**: [立即访问](https://www.producthunt.com/r/J4VCWRKGE2LFQL?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29)
-**Product Hunt**: [View on Product Hunt](https://www.producthunt.com/products/proxyrouter?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29)
+## [28. VILOG](https://www.producthunt.com/products/vilog?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29)
+**标语**：See your fitness progress in 3D
+**介绍**：Turn your iPhone into a 3D body journal. Take four quick shots, get a 3D model of your body, and compare scans from different dates side by side. Log sets and reps and plan rest days by muscle. Free right now: one 3D scan every day.
+**产品网站**: [立即访问](https://www.producthunt.com/r/P4IJV6FU6R4LEQ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29)
+**Product Hunt**: [View on Product Hunt](https://www.producthunt.com/products/vilog?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29)
 
-![ProxyRouter](https://ph-files.imgix.net/launch-image-uploads/5c15c555-f30a-471a-ab4e-cec74fbf51b5/60116463dc1b53b154f28673b368062aef1c5be143c82d023d1e941a63d91c9b.jpeg?auto=format)
+![VILOG](https://ph-files.imgix.net/ce667218-4683-4877-98a3-12742813de1b.jpeg?auto=format)
 
-**关键词**：no TUN, ProxyRouter, Give every Mac app its own proxy with no domain list
-**票数**: 🔺68
+**关键词**：VILOG, See your fitness progress in 3D
+**票数**: 🔺69
 **是否精选**：是
 **发布时间**：2026年12月15日 PM04:01 (北京时间)
 
@@ -428,23 +428,23 @@
 
 ![Aglit AI](https://ph-files.imgix.net/101caab7-8dc4-454f-9c0a-1c7d5c8e20ee.png?auto=format)
 
-**关键词**：Aglit AI, Control AI agents and desktops with your team
-**票数**: 🔺67
+**关键词**：Control AI agents and desktops with your team, Aglit AI
+**票数**: 🔺69
 **是否精选**：是
 **发布时间**：2026年12月15日 PM04:01 (北京时间)
 
 ---
 
-## [30. Tabbit](https://www.producthunt.com/products/tabbit-3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29)
-**标语**：Free AI autocomplete for every app on your Mac
-**介绍**：Tabbit shows the next words in grey right at your cursor, in Mail, Notes, Slack, your browser and any other app. Press Tab to take a word. The AI runs on your Mac, so nothing you type leaves it. Free, open source, no account.
-**产品网站**: [立即访问](https://www.producthunt.com/r/AR37EVQFQZ2DTK?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29)
-**Product Hunt**: [View on Product Hunt](https://www.producthunt.com/products/tabbit-3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29)
+## [30. Yoob](https://www.producthunt.com/products/yoob?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29)
+**标语**：Siri reimagined: a live avatar that runs your Mac by voice
+**介绍**：You think faster than you type, and you feel more than you say. Astrid gets both. She lives on your Mac with a real face, a voice full of emotion and ears that catch your tone. Talk and she answers out loud. She takes meeting notes, controls your whole Mac by voice, gets things done or just keeps you company. The breakthrough: her brain, voice, ears and face can all run on your Mac, even offline. Her ears rank #1 on the HuggingFace ASR Leaderboard, 100x faster than real time.
+**产品网站**: [立即访问](https://www.producthunt.com/r/ZHWDSEABPTKUSJ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29)
+**Product Hunt**: [View on Product Hunt](https://www.producthunt.com/products/yoob?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+My_PH_APP+%28ID%3A+138680%29)
 
-![Tabbit](https://ph-files.imgix.net/a74ca72c-74f4-4d1d-bbde-7695fbba086e.png?auto=format)
+![Yoob](https://ph-files.imgix.net/2ffc8299-736b-4ace-a975-d4a668e2c97e.png?auto=format)
 
-**关键词**：Tabbit, Free AI autocomplete for every app on your Mac
-**票数**: 🔺67
+**关键词**：Siri reimagined: a live avatar that runs your Mac by voice, Yoob
+**票数**: 🔺69
 **是否精选**：是
 **发布时间**：2026年12月15日 PM04:01 (北京时间)
 
